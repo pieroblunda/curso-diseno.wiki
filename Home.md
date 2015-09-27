@@ -2,8 +2,12 @@ Welcome to the curso-diseno wiki!
 
 ## Temas
 
-* Presentacion personal: experiencia y trayectoria
-* El motivo de porque realizo el curso
+### Presentacion personal: experiencia y trayectoria
+15min. Mostrar mi CV, y mi repositorio de GitHub. Mostrar mi portfolio.
+
+### El motivo de porque realizo el curso
+15min. Encuentro gran dificultad para encontrar buenos diseñadores gráficos orientados al desarrollo web. Ninguno de ellos entrega documentación sobre el producto. El trabajo va en aumento y en el futuro quizás busque nuevos talentos.
+
 * Presentacion del curso y de los temas del curso
 * La problematica disenadores vs programadores No se peleen!!!
 * Por que es distinto disenar para web que para revista?
