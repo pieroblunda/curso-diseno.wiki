@@ -15,7 +15,7 @@ A quien esta orientado el curso? Con que aptitudes salen del curso? Por que debe
 15min. Historicamente los programadores y los diseñadores se pelearon. Ambos culpan al otro y lo apodan "marciano". La principal herramienta debe ser conocer al enemigo para poder enfrentarlo. Los diseñadores, llenos de creatividad, deben aprender a pensar como programadores, aunque esto no implica que aprendan a programar.
 
 ### Por que es distinto disenar para web que para revista?
-60min. Los diseñadores deben serntise cómodos con herramientas alternativas a Illustrator. Cuantos diseñadores domina Firworks? Existen diferencias entre una hoja de papel y una pagina web
+120min. Los diseñadores deben serntise cómodos con herramientas alternativas a Illustrator. Cuantos diseñadores domina Firworks? Existen diferencias entre una hoja de papel y una pagina web
 
 * Las revistas no tienen Scroll
 * Las revistas no se maquean, sino que se imprimen como si fueran fotos
@@ -28,10 +28,18 @@ A quien esta orientado el curso? Con que aptitudes salen del curso? Por que debe
 * En web, es muy común usar la web en distintos idiomas. El español es un 30% mas largo que el ingles.
 * En una revista, el contenido publicado es similar o igual al diseño realizado. En una web, se usan variables de programación para ajustar el contenido a la interacción de usuario, por lo que es muy común utilizar textos placeholders. Los textos pueden ser mas largos y eso afectar el diseño.
 * En una revista, el diseño se hace y se acepta casi tal cual como esta, mientras que en web, interviene un programador que tiene limitaciones y el trabajo se hace para que otra persona deba leerlo y maquetarlo.
+* Las revistas no tienen un menú de opciones
+* Las webs tienen que verse bien en muchos navegadores mientras que las revistas simplemente se miran en papel.
 
-* Conocer la estructura de la web
-* Conocer los elementos de la web: los controles
+### Conocer la estructura de la web
+* Una web se compone de HTML, CSS e imagenes
+* Secciones de una web: heder, aside, body, footer, menu
 * Que es responsive?
+* Los controles de la web: input, textarea, el scrollbar, radio, checks
+* El paradigma cliente servidor
+
+* Conocer los elementos de la web: los controles
+
 * Que piensan los programadores de los diseñadores?
 * Que piensan los diseñadores de los programadores?
 * Malos y buenos ejemplos de diseño web.
