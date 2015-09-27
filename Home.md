@@ -35,18 +35,20 @@ A quien esta orientado el curso? Con que aptitudes salen del curso? Por que debe
 30min. Tema introductorio para conocer a los diseñadores y a las mujeres. Los programadores son hombres y las diseñadoras son mujeres. Por que? Tema evolutivo. Los hombres son malos para distinguir colores (hecho comprobado) al mismo tiempo que en la facultad de ingeniería el 90% de los alumnos son hombres. Entones, no solo tenemos que aprender a entender a los programadores, sino que tenemos que aprender a entender a los hombres!!! (risas).
 
 ### Conocer la estructura de la web
+30min
 * Una web se compone de HTML, CSS e imagenes
-* Secciones de una web: heder, aside, body, footer, menu
+* Secciones de una web: header, aside, body, footer, menu
 * Que es responsive?
 * Los controles de la web: input, textarea, el scrollbar, radio, checks
-* Los 
+* La estructura de la web con ejemplos. 
 * El paradigma cliente servidor
 
-
+### Conceptos basicos de maquetacion web
+30min. Guia rapida de los pasos para construir una web. La intervención del diseñador. Es importante hacer en este apartado hincapié sobre el concepto de columnas y un diseño incremental. Es importante que se definan las directrices básicas como la hubicacion del menú, la estructura de columnas y otras cosas que construyen el núcleo del diseño.
 
 * Que piensan los programadores de los diseñadores?
 * Que piensan los diseñadores de los programadores?
 * Malos y buenos ejemplos de diseño web.
 * Como entregar un trabajo terminado a un programador.
-* Conceptos basicos de maquetacion web
+
 * Conceptos basicos de hojas de estilos
