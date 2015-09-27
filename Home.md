@@ -20,7 +20,14 @@ A quien esta orientado el curso? Con que aptitudes salen del curso? Por que debe
 * Las revistas no tienen Scroll
 * Las revistas no se maquean, sino que se imprimen como si fueran fotos
 * La tipografia tiene que ser legible en una pantalla, en lugar de papel.
-* Las revistas no cambian de tamaño mientras el usuario
+* Las revistas no cambian de tamaño mientras el usuario (un usuario puede rotar un iPad y seguir leyendo)
+* En web, El espacio de almacenamiento en disco que ocupa el diseño es importante.
+* Las revistas no tienen un costo de computo por las decisiones del diseñador (por ejemplo, elegir muchas tipografías ocupa espacio)
+* Las revistas tienen una experiencia de usuario distinta a una web. Una reviste no tiene como variables la conexión a internet, el dispositivo desde donde se esta leyendo, etc.
+* En una revista se da vuelta la pagina, mientras que en una web puede haber un link o cambiar parcialmente el contenido.
+* En web, es muy común usar la web en distintos idiomas. El español es un 30% mas largo que el ingles.
+* En una revista, el contenido publicado es similar o igual al diseño realizado. En una web, se usan variables de programación para ajustar el contenido a la interacción de usuario, por lo que es muy común utilizar textos placeholders. Los textos pueden ser mas largos y eso afectar el diseño.
+* En una revista, el diseño se hace y se acepta casi tal cual como esta, mientras que en web, interviene un programador que tiene limitaciones y el trabajo se hace para que otra persona deba leerlo y maquetarlo.
 
 * Conocer la estructura de la web
 * Conocer los elementos de la web: los controles
