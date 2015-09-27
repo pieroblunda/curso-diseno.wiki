@@ -31,14 +31,18 @@ A quien esta orientado el curso? Con que aptitudes salen del curso? Por que debe
 * Las revistas no tienen un menú de opciones
 * Las webs tienen que verse bien en muchos navegadores mientras que las revistas simplemente se miran en papel.
 
+### Los programadores vienen de marte, las diseñadoras son de venus.
+30min. Tema introductorio para conocer a los diseñadores y a las mujeres. Los programadores son hombres y las diseñadoras son mujeres. Por que? Tema evolutivo. Los hombres son malos para distinguir colores (hecho comprobado) al mismo tiempo que en la facultad de ingeniería el 90% de los alumnos son hombres. Entones, no solo tenemos que aprender a entender a los programadores, sino que tenemos que aprender a entender a los hombres!!! (risas).
+
 ### Conocer la estructura de la web
 * Una web se compone de HTML, CSS e imagenes
 * Secciones de una web: heder, aside, body, footer, menu
 * Que es responsive?
 * Los controles de la web: input, textarea, el scrollbar, radio, checks
+* Los 
 * El paradigma cliente servidor
 
-* Conocer los elementos de la web: los controles
+
 
 * Que piensan los programadores de los diseñadores?
 * Que piensan los diseñadores de los programadores?
