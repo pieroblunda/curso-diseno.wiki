@@ -30,25 +30,31 @@ A quien esta orientado el curso? Con que aptitudes salen del curso? Por que debe
 * En una revista, el diseño se hace y se acepta casi tal cual como esta, mientras que en web, interviene un programador que tiene limitaciones y el trabajo se hace para que otra persona deba leerlo y maquetarlo.
 * Las revistas no tienen un menú de opciones
 * Las webs tienen que verse bien en muchos navegadores mientras que las revistas simplemente se miran en papel.
+* Las revistan se disenan con capas ensimadas, mientras que las webs se construyen con el modelo de caja.
 
 ### Los programadores vienen de marte, las diseñadoras son de venus.
 30min. Tema introductorio para conocer a los diseñadores y a las mujeres. Los programadores son hombres y las diseñadoras son mujeres. Por que? Tema evolutivo. Los hombres son malos para distinguir colores (hecho comprobado) al mismo tiempo que en la facultad de ingeniería el 90% de los alumnos son hombres. Entones, no solo tenemos que aprender a entender a los programadores, sino que tenemos que aprender a entender a los hombres!!! (risas).
 
 ### Conocer la estructura de la web
-30min
+60min
 * Una web se compone de HTML, CSS e imagenes
 * Secciones de una web: header, aside, body, footer, menu
 * Que es responsive?
 * Los controles de la web: input, textarea, el scrollbar, radio, checks
 * La estructura de la web con ejemplos. 
+* El modelo de caja.
 * El paradigma cliente servidor
 
 ### Conceptos basicos de maquetacion web
-30min. Guia rapida de los pasos para construir una web. La intervención del diseñador. Es importante hacer en este apartado hincapié sobre el concepto de columnas y un diseño incremental. Es importante que se definan las directrices básicas como la hubicacion del menú, la estructura de columnas y otras cosas que construyen el núcleo del diseño.
+60min. Guia rapida de los pasos para construir una web. La intervención del diseñador. Es importante hacer en este apartado hincapié sobre el concepto de columnas y un diseño incremental. Es importante que se definan las directrices básicas como la hubicacion del menú, la estructura de columnas y otras cosas que construyen el núcleo del diseño.
 
-* Que piensan los programadores de los diseñadores?
-* Que piensan los diseñadores de los programadores?
+### Que piensan los programadores de los diseñadores?
+15min. Los programadores piensan que los diseñadores son egoístas y personas que no le importa mas que hacer el diseño y terminar ahi. Maldicen constantemente a los diseñadores por enviar los diseños en formato PDF (photoshop), programa que los programadores no saben usar o no tienen instalado
+
+### Que piensan los diseñadores de los programadores?
+15min. 
+
 * Malos y buenos ejemplos de diseño web.
-* Como entregar un trabajo terminado a un programador.
+* Prepararse para la inserción laboral: como entregar un trabajo terminado a un programador.
 
 * Conceptos basicos de hojas de estilos
