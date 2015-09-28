@@ -15,7 +15,7 @@ A quien esta orientado el curso? Con que aptitudes salen del curso? Por que debe
 15min. Historicamente los programadores y los diseñadores se pelearon. Ambos culpan al otro y lo apodan "marciano". La principal herramienta debe ser conocer al enemigo para poder enfrentarlo. Los diseñadores, llenos de creatividad, deben aprender a pensar como programadores, aunque esto no implica que aprendan a programar.
 
 ### Por que es distinto disenar para web que para revista?
-120min. Los diseñadores deben serntise cómodos con herramientas alternativas a Illustrator. Cuantos diseñadores domina Firworks? Existen diferencias entre una hoja de papel y una pagina web
+180min. Los diseñadores deben serntise cómodos con herramientas alternativas a Illustrator. Cuantos diseñadores domina Firworks? Existen diferencias entre una hoja de papel y una pagina web
 
 * Las revistas no tienen Scroll
 * Las revistas no se maquean, sino que se imprimen como si fueran fotos
@@ -31,6 +31,8 @@ A quien esta orientado el curso? Con que aptitudes salen del curso? Por que debe
 * Las revistas no tienen un menú de opciones
 * Las webs tienen que verse bien en muchos navegadores mientras que las revistas simplemente se miran en papel.
 * Las revistan se disenan con capas ensimadas, mientras que las webs se construyen con el modelo de caja.
+* En web, siempre se debe buscar el patrón. Lo que se repite es bueno. Lo que no tiene un patrón o regla, es malo.
+* La elección de colores: formato impresora, formato monitor: CMYK vs RGB
 
 ### Los programadores vienen de marte, las diseñadoras son de venus.
 30min. Tema introductorio para conocer a los diseñadores y a las mujeres. Los programadores son hombres y las diseñadoras son mujeres. Por que? Tema evolutivo. Los hombres son malos para distinguir colores (hecho comprobado) al mismo tiempo que en la facultad de ingeniería el 90% de los alumnos son hombres. Entones, no solo tenemos que aprender a entender a los programadores, sino que tenemos que aprender a entender a los hombres!!! (risas).
@@ -63,7 +65,10 @@ A quien esta orientado el curso? Con que aptitudes salen del curso? Por que debe
 ### Modelo de trabajo: los roles
 15min. Mientras que los diseñadores piensan que el diseño se hace y simplemente el programador debe hacerlo, esto no es cierto. La diseñadora no debe sentirse mal si su diseño es rechazado, sino que debe siempre preguntar por que. En muchos casos se trabaja en el par programador-disenador, aunque esto no es del todo cierto. Los roles que intervienen son Disenador, Ingeniero y programador. Se puede comparar con la construcción de un edificio. Las personas que actúan son Arquitecto, Ingeniero civil y albañil. Lo que ocurre es que para abaratar presupuestos el programador también cumple el rol de ingeniero. Un programador poco profesional puede rechazar un diseño porque no sabe hacerlo o porque puede demandar mucho tiempo en maquetar. 
 
-* Malos y buenos ejemplos de diseño web.
-* Prepararse para la inserción laboral: como entregar un trabajo terminado a un programador.
+### Malos y buenos ejemplos de diseño web.
+30min. Buenos y malos ejemplos de diseño web realizados por Piero. Malo: arquitectura de gpEstudio. Bueno: alguno de vaina.
 
-* Conceptos basicos de hojas de estilos
+### Prepararse para la inserción laboral: como entregar un trabajo terminado a un programador.
+60min. Presentar un documento estándar para la entrega de un material.
+
+### Conceptos basicos de hojas de estilos
