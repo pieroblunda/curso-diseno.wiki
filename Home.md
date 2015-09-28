@@ -26,13 +26,13 @@ Welcome to the curso-diseno wiki!
 * La problematica disenadores vs programadores No se peleen!!!
 15min. Historicamente los programadores y los diseñadores se pelearon. Ambos culpan al otro y lo apodan "marciano". La principal herramienta debe ser conocer al enemigo para poder enfrentarlo. Los diseñadores, llenos de creatividad, deben aprender a pensar como programadores, aunque esto no implica que aprendan a programar.
 
-### Que piensan los programadores de los diseñadores?
+* Que piensan los programadores de los diseñadores?
 15min. Los programadores piensan que los diseñadores son egoístas y personas que no le importa mas que hacer el diseño y terminar ahi. Maldicen constantemente a los diseñadores por enviar los diseños en formato PDF (photoshop), programa que los programadores no saben usar o no tienen instalado
 
 * Que piensan los diseñadores de los programadores?
 15min. Son personas que discuten todo, que tienen requerimientos sin sentido, que vienen de otro planeta. Piensan que son malos compañeros de trabajo y que critican lo que no saben (el diseño). Muchas veces son muy críticos y poco tolerantes. Y lo peor de todo, que rechazan diseños que no tienen que rechazar.
 
-* Por que es distinto disenar para web que para revista?
+### Por que es distinto disenar para web que para revista?
 180min. Los diseñadores deben serntise cómodos con herramientas alternativas a Illustrator. Cuantos diseñadores domina Firworks? Existen diferencias entre una hoja de papel y una pagina web
 
 * Las revistas no tienen Scroll
