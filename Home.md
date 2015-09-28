@@ -5,8 +5,20 @@ Welcome to the curso-diseno wiki!
 ### Presentacion personal: experiencia y trayectoria
 15min. Mostrar mi CV, y mi repositorio de GitHub. Mostrar mi portfolio.
 
-### El motivo de porque realizo el curso
+### Introduccion
+
+* El motivo de porque realizo el curso
 15min. Encuentro gran dificultad para encontrar buenos diseñadores gráficos orientados al desarrollo web. Ninguno de ellos entrega documentación sobre el producto. El trabajo va en aumento y en el futuro quizás busque nuevos talentos.
+
+* Los programadores vienen de marte, las diseñadoras son de venus.
+30min. Tema introductorio para conocer a los diseñadores y a las mujeres. Los programadores son hombres y las diseñadoras son mujeres. Por que? Tema evolutivo. Los hombres son malos para distinguir colores (hecho comprobado) al mismo tiempo que en la facultad de ingeniería el 90% de los alumnos son hombres. Entones, no solo tenemos que aprender a entender a los programadores, sino que tenemos que aprender a entender a los hombres!!! (risas).
+
+* Definiciones
+15min. Mostrar definiciones utililes para comprender el curso
+  * Maquetacion
+  * Programador
+  * Disenador
+  * Ingeniero
 
 ### Presentacion del curso y de los temas del curso
 15min. A quien esta orientado el curso? Con que aptitudes salen del curso? Por que deberían hacerlo?
@@ -34,15 +46,6 @@ Welcome to the curso-diseno wiki!
 * En web, siempre se debe buscar el patrón. Lo que se repite es bueno. Lo que no tiene un patrón o regla, es malo.
 * La elección de colores: formato impresora, formato monitor: CMYK vs RGB
 * Iconografia - Seleccion de iconos adecuados
-
-### Los programadores vienen de marte, las diseñadoras son de venus.
-30min. Tema introductorio para conocer a los diseñadores y a las mujeres. Los programadores son hombres y las diseñadoras son mujeres. Por que? Tema evolutivo. Los hombres son malos para distinguir colores (hecho comprobado) al mismo tiempo que en la facultad de ingeniería el 90% de los alumnos son hombres. Entones, no solo tenemos que aprender a entender a los programadores, sino que tenemos que aprender a entender a los hombres!!! (risas).
-
-### Definiciones
-15min. Mostrar definiciones utililes para comprender el curso
-* Maquetacion
-* Programador
-* Disenador
 
 ### Conocer la estructura de la web
 60min
