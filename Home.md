@@ -72,3 +72,9 @@ A quien esta orientado el curso? Con que aptitudes salen del curso? Por que debe
 60min. Presentar un documento estándar para la entrega de un material.
 
 ### Conceptos basicos de hojas de estilos
+60min. Presentar el proceso de construcción de una hoja de estilos.
+* Ir de los general a lo particular.
+* Las reglas en la hoja de estilo
+* Redefinicion de estilos
+* La complejidad en una hoja de estilos crece exponencialmente.
+* Informacion redundante es dañino para el proyecto. El caos es malo.
