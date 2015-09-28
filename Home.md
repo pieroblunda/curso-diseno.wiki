@@ -9,7 +9,7 @@ Welcome to the curso-diseno wiki!
 15min. Encuentro gran dificultad para encontrar buenos diseñadores gráficos orientados al desarrollo web. Ninguno de ellos entrega documentación sobre el producto. El trabajo va en aumento y en el futuro quizás busque nuevos talentos.
 
 ### Presentacion del curso y de los temas del curso
-A quien esta orientado el curso? Con que aptitudes salen del curso? Por que deberían hacerlo?
+15min. A quien esta orientado el curso? Con que aptitudes salen del curso? Por que deberían hacerlo?
 
 ### La problematica disenadores vs programadores No se peleen!!!
 15min. Historicamente los programadores y los diseñadores se pelearon. Ambos culpan al otro y lo apodan "marciano". La principal herramienta debe ser conocer al enemigo para poder enfrentarlo. Los diseñadores, llenos de creatividad, deben aprender a pensar como programadores, aunque esto no implica que aprendan a programar.
