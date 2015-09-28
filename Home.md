@@ -35,6 +35,12 @@ A quien esta orientado el curso? Con que aptitudes salen del curso? Por que debe
 ### Los programadores vienen de marte, las diseñadoras son de venus.
 30min. Tema introductorio para conocer a los diseñadores y a las mujeres. Los programadores son hombres y las diseñadoras son mujeres. Por que? Tema evolutivo. Los hombres son malos para distinguir colores (hecho comprobado) al mismo tiempo que en la facultad de ingeniería el 90% de los alumnos son hombres. Entones, no solo tenemos que aprender a entender a los programadores, sino que tenemos que aprender a entender a los hombres!!! (risas).
 
+### Definiciones
+15min. Mostrar definiciones utililes para comprender el curso
+* Maquetacion
+* Programador
+* Disenador
+
 ### Conocer la estructura de la web
 60min
 * Una web se compone de HTML, CSS e imagenes
@@ -52,7 +58,10 @@ A quien esta orientado el curso? Con que aptitudes salen del curso? Por que debe
 15min. Los programadores piensan que los diseñadores son egoístas y personas que no le importa mas que hacer el diseño y terminar ahi. Maldicen constantemente a los diseñadores por enviar los diseños en formato PDF (photoshop), programa que los programadores no saben usar o no tienen instalado
 
 ### Que piensan los diseñadores de los programadores?
-15min. 
+15min. Son personas que discuten todo, que tienen requerimientos sin sentido, que vienen de otro planeta. Piensan que son malos compañeros de trabajo y que critican lo que no saben (el diseño). Muchas veces son muy críticos y poco tolerantes. Y lo peor de todo, que rechazan diseños que no tienen que rechazar.
+
+### Modelo de trabajo: los roles
+15min. Mientras que los diseñadores piensan que el diseño se hace y simplemente el programador debe hacerlo, esto no es cierto. La diseñadora no debe sentirse mal si su diseño es rechazado, sino que debe siempre preguntar por que. En muchos casos se trabaja en el par programador-disenador, aunque esto no es del todo cierto. Los roles que intervienen son Disenador, Ingeniero y programador. Se puede comparar con la construcción de un edificio. Las personas que actúan son Arquitecto, Ingeniero civil y albañil. Lo que ocurre es que para abaratar presupuestos el programador también cumple el rol de ingeniero. Un programador poco profesional puede rechazar un diseño porque no sabe hacerlo o porque puede demandar mucho tiempo en maquetar. 
 
 * Malos y buenos ejemplos de diseño web.
 * Prepararse para la inserción laboral: como entregar un trabajo terminado a un programador.
